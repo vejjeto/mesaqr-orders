@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/vejjeto/mesaqr-orders/actions/workflows/ci.yml/badge.svg)](https://github.com/vejjeto/mesaqr-orders/actions/workflows/ci.yml)
 
+![Vista previa de MesaQR Orders en modo oscuro](./docs/preview.png)
+
 **Menú digital QR por mesa, pedidos directos sin comisiones (mesa y WhatsApp), generador de tarjetas QR imprimibles en SVG y Kitchen Display System (KDS) en tiempo real vía SSE (`<100ms`).**
 
 MesaQR Orders elimina las comisiones del 25–30% de las apps de entrega para restaurantes independientes. El cliente escanea el QR de su mesa (`/m/brasa-urbana?table=4`), personaliza modificadores, envía el pedido directo a cocina o confirma por WhatsApp, y la pantalla de cocina recibe el ticket al instante mediante Server-Sent Events sin necesidad de WebSockets ni brokers externos en despliegue single-node.
