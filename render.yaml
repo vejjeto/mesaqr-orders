@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: mesaqr-orders
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    disk:
+      name: mesaqr-orders-data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3012"
+      - key: DATABASE_URL
+        value: "file:/app/data/mesaqr.db"
